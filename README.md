@@ -1,4 +1,4 @@
-Word 2002 Clonefor Windows 7/8/8.1/10(idk it works on windows 7 and 8 neither 8.1 since i havent tested yet)
+Word 2002 Clone for Windows 7/8/8.1/10(For windows 7 i haven't tested yet)
 ============
 Windows LH plex demo Word 2002(aka Word 12) is part of Office 2002 suit(aka office 12 which is the concept of office 2007) which not functional now it was working as it was real!
 old readme stuff
