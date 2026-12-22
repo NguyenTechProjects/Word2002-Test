@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
+    <MSBuildProjectExtensionsPath>obj\NotepadClone\</MSBuildProjectExtensionsPath>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
     <ProductVersion>8.0.30703</ProductVersion>
@@ -10,8 +11,9 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>MyNotepad</RootNamespace>
     <AssemblyName>NotepadClone</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
-    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
     <FileAlignment>512</FileAlignment>
     <SccProjectName>
     </SccProjectName>
@@ -21,6 +23,22 @@
     </SccAuxPath>
     <SccProvider>
     </SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\ADMIN\Desktop\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
     <PlatformTarget>x86</PlatformTarget>
@@ -31,6 +49,7 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
     <PlatformTarget>x86</PlatformTarget>
@@ -40,9 +59,22 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationIcon>icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>0BE243DA0C6B9D17EBF85B1111B43383AD3BF74B</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>NotepadClone_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -124,6 +156,9 @@
     <Compile Include="SaveChangesPrompt.Designer.cs">
       <DependentUpon>SaveChangesPrompt.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="About.aa-DJ.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="About.resx">
       <DependentUpon>About.cs</DependentUpon>
     </EmbeddedResource>
@@ -162,6 +197,7 @@
       <DependentUpon>SaveChangesPrompt.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="app.config" />
+    <None Include="NotepadClone_TemporaryKey.pfx" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -173,8 +209,50 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\142_Office install icon.png" />
+    <None Include="Resources\word.png" />
+    <None Include="Resources\decoration.png" />
+    <None Include="Resources\doc top1.png" />
+    <None Include="Resources\doc top.png" />
+    <None Include="Resources\View Properties.png" />
+    <None Include="Resources\resize corner.png" />
+    <None Include="Resources\corner 11.png" />
+    <None Include="Resources\corner 1.png" />
+    <None Include="Resources\toolbar2 background3.png" />
+    <None Include="Resources\Status bar1.png" />
+    <None Include="Resources\statusbackground.png" />
+    <None Include="Resources\280_office plex cube.png" />
+    <None Include="Resources\seporater v2.png" />
+    <None Include="Resources\Search box.png" />
+    <None Include="Resources\ruler.png" />
+    <None Include="Resources\Task Panel1.png" />
+    <None Include="Resources\Again fixes.png" />
+    <None Include="Resources\toolbar2 background2.png" />
+    <None Include="Resources\Status bar.png" />
+    <None Include="Resources\seporator.png" />
+    <None Include="Resources\text area.png" />
+    <None Include="Resources\Background.png" />
+    <None Include="Resources\Task Panel.png" />
+    <None Include="Resources\no background - aim to fix dpo and window issues.png" />
+    <None Include="Resources\toolbar2 background1.png" />
+    <None Include="Resources\Type a question.png" />
+    <None Include="Resources\toolbar2 background.png" />
+    <None Include="Resources\test.png" />
+    <None Include="Resources\Word icon.png" />
     <None Include="BigIcon.png" />
     <Content Include="icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>

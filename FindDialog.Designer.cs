@@ -31,7 +31,9 @@
             this.controlDownRadioButton = new System.Windows.Forms.RadioButton();
             this.controlUpRadioButton = new System.Windows.Forms.RadioButton();
             this.controlTextBox = new System.Windows.Forms.TextBox();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // buttonFindNext
@@ -122,6 +124,15 @@
             this.controlTextBox.TextChanged += new System.EventHandler(this.controlTextBox_TextChanged);
             this.controlTextBox.Enter += new System.EventHandler(this.controlTextBox_Enter);
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::MyNotepad.Properties.Resources._207_preview_bg;
+            this.pictureBox1.Location = new System.Drawing.Point(-17, -12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(381, 128);
+            this.pictureBox1.TabIndex = 6;
+            this.pictureBox1.TabStop = false;
+            // 
             // FindDialog
             // 
             this.AcceptButton = this.buttonFindNext;
@@ -135,6 +146,7 @@
             this.Controls.Add(this.labelFindWhat);
             this.Controls.Add(this.buttonCancel);
             this.Controls.Add(this.buttonFindNext);
+            this.Controls.Add(this.pictureBox1);
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "FindDialog";
@@ -146,6 +158,7 @@
             this.Load += new System.EventHandler(this.FindDialog_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -161,5 +174,6 @@
         private System.Windows.Forms.RadioButton controlDownRadioButton;
         private System.Windows.Forms.RadioButton controlUpRadioButton;
         private System.Windows.Forms.TextBox controlTextBox;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

@@ -29,6 +29,8 @@
             this.labelFooter = new System.Windows.Forms.Label();
             this.buttonCancel = new System.Windows.Forms.Button();
             this.buttonOk = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // labelHeader
@@ -90,6 +92,15 @@
             this.buttonOk.UseVisualStyleBackColor = true;
             this.buttonOk.Click += new System.EventHandler(this.buttonOk_Click);
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::MyNotepad.Properties.Resources._207_preview_bg;
+            this.pictureBox1.Location = new System.Drawing.Point(-15, -11);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(381, 128);
+            this.pictureBox1.TabIndex = 7;
+            this.pictureBox1.TabStop = false;
+            // 
             // PageSetupHeaderFooter
             // 
             this.AcceptButton = this.buttonOk;
@@ -103,6 +114,7 @@
             this.Controls.Add(this.labelFooter);
             this.Controls.Add(this.controlHeaderTextBox);
             this.Controls.Add(this.labelHeader);
+            this.Controls.Add(this.pictureBox1);
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "PageSetupHeaderFooter";
@@ -110,6 +122,7 @@
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Page Setup - Header & Footer";
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -123,5 +136,6 @@
         private System.Windows.Forms.Label labelFooter;
         private System.Windows.Forms.Button buttonCancel;
         private System.Windows.Forms.Button buttonOk;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

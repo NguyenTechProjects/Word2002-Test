@@ -30,6 +30,8 @@
             this.buttonGoTo = new System.Windows.Forms.Button();
             this.buttonCancel = new System.Windows.Forms.Button();
             this.controlToolTip = new System.Windows.Forms.ToolTip(this.components);
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // labelLineNumber
@@ -45,16 +47,16 @@
             // 
             this.controlLineNumberTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.controlLineNumberTextBox.Location = new System.Drawing.Point(12, 25);
+            this.controlLineNumberTextBox.Location = new System.Drawing.Point(86, 6);
             this.controlLineNumberTextBox.Name = "controlLineNumberTextBox";
-            this.controlLineNumberTextBox.Size = new System.Drawing.Size(216, 20);
+            this.controlLineNumberTextBox.Size = new System.Drawing.Size(335, 20);
             this.controlLineNumberTextBox.TabIndex = 1;
             this.controlLineNumberTextBox.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.controlLineNumberTextBox_KeyPress);
             // 
             // buttonGoTo
             // 
             this.buttonGoTo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.buttonGoTo.Location = new System.Drawing.Point(72, 56);
+            this.buttonGoTo.Location = new System.Drawing.Point(265, 56);
             this.buttonGoTo.Name = "buttonGoTo";
             this.buttonGoTo.Size = new System.Drawing.Size(75, 23);
             this.buttonGoTo.TabIndex = 2;
@@ -66,7 +68,7 @@
             // 
             this.buttonCancel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.buttonCancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.buttonCancel.Location = new System.Drawing.Point(153, 56);
+            this.buttonCancel.Location = new System.Drawing.Point(346, 56);
             this.buttonCancel.Name = "buttonCancel";
             this.buttonCancel.Size = new System.Drawing.Size(75, 23);
             this.buttonCancel.TabIndex = 3;
@@ -74,17 +76,28 @@
             this.buttonCancel.UseVisualStyleBackColor = true;
             this.buttonCancel.Click += new System.EventHandler(this.buttonCancel_Click);
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::MyNotepad.Properties.Resources._207_preview_bg;
+            this.pictureBox1.Location = new System.Drawing.Point(-14, -22);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(484, 156);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 4;
+            this.pictureBox1.TabStop = false;
+            // 
             // GoToLinePrompt
             // 
             this.AcceptButton = this.buttonGoTo;
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.buttonCancel;
-            this.ClientSize = new System.Drawing.Size(240, 91);
+            this.ClientSize = new System.Drawing.Size(433, 91);
             this.Controls.Add(this.buttonCancel);
             this.Controls.Add(this.buttonGoTo);
             this.Controls.Add(this.controlLineNumberTextBox);
             this.Controls.Add(this.labelLineNumber);
+            this.Controls.Add(this.pictureBox1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
@@ -94,6 +107,7 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.Manual;
             this.Text = "Go To Line";
             this.Load += new System.EventHandler(this.GoToLinePrompt_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -106,5 +120,6 @@
         private System.Windows.Forms.Button buttonGoTo;
         private System.Windows.Forms.Button buttonCancel;
         private System.Windows.Forms.ToolTip controlToolTip;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

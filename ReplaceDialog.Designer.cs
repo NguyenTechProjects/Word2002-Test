@@ -32,6 +32,8 @@
             this.controlReplaceWithTextBox = new System.Windows.Forms.TextBox();
             this.labelReplaceWith = new System.Windows.Forms.Label();
             this.controlMatchCaseCheckBox = new System.Windows.Forms.CheckBox();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // buttonFindNext
@@ -128,6 +130,15 @@
             this.controlMatchCaseCheckBox.Text = "Match &case";
             this.controlMatchCaseCheckBox.UseVisualStyleBackColor = true;
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::MyNotepad.Properties.Resources._207_preview_bg;
+            this.pictureBox1.Location = new System.Drawing.Point(-27, 0);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(420, 198);
+            this.pictureBox1.TabIndex = 7;
+            this.pictureBox1.TabStop = false;
+            // 
             // ReplaceDialog
             // 
             this.AcceptButton = this.buttonFindNext;
@@ -144,6 +155,7 @@
             this.Controls.Add(this.buttonReplaceAll);
             this.Controls.Add(this.buttonReplace);
             this.Controls.Add(this.buttonFindNext);
+            this.Controls.Add(this.pictureBox1);
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "ReplaceDialog";
@@ -153,6 +165,7 @@
             this.Text = "Replace";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.ReplaceDialog_FormClosing);
             this.Load += new System.EventHandler(this.ReplaceDialog_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -169,5 +182,6 @@
         private System.Windows.Forms.TextBox controlReplaceWithTextBox;
         private System.Windows.Forms.Label labelReplaceWith;
         private System.Windows.Forms.CheckBox controlMatchCaseCheckBox;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

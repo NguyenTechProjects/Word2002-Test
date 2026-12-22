@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\ADMIN\source\repos\Project MSN2002\Project MSN2002\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FileDlgExtenders_v10\FileDialogControlBase.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="FileDlgExtenders_v10\HelperTypes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="FindDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GoToLinePrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\FileDlgExtenders_v10\FileDialogControlBase.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\FileDlgExtenders_v10\HelperTypes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\FindDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\GoToLinePrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\PageSetupHeaderFooter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\ReplaceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\SaveChangesPrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotepadClone-master\SaveOpenDialog.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PageSetupHeaderFooter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReplaceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SaveChangesPrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SaveOpenDialog.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
